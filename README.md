@@ -32,5 +32,5 @@ setup steps.
 - Educational demo, not production-ready software.
 - The LLM runs locally; only the weather tool calls the internet
   (Open-Meteo, no API key).
-- Notebooks 2 generate a `study_note.md` file when run.
-- Notebooks 3 generate a `study_notes.md` file when run.
+- Notebooks 2 generate a `study_note.md` file when run
+- Notebooks 3 generate a `study_notes.md` file when run
