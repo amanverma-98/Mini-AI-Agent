@@ -1,0 +1,5 @@
+ollama
+pypdf
+scikit-learn
+requests
+notebook
